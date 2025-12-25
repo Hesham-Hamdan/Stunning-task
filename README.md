@@ -1,36 +1,75 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# **Stunning.so Candidate Task: AI Prompt Refiner**
 
-## Getting Started
+## **🚀 Overview**
 
-First, run the development server:
+This project is a specialized "Prompt Refiner" built for the Stunning.so ecosystem.
+
+**The Problem:** Users often have vague ideas ("I want a bakery site") which leads to generic AI generation.
+
+**The Solution:** A friction-reducing interface that acts as an "architect," transforming rough ideas into professional, developer-ready specifications _before_ the generation phase begins.
+
+## **🛠️ Tech Stack**
+
+- **Framework:** Next.js 16 (App Router)
+- **Styling:** Tailwind CSS (Glassmorphism/Dark Mode aesthetic)
+- **AI Logic:** OpenAI SDK (configured for **Groq Llama 3** for speed)
+- **Icons:** Lucide React
+
+## **⚡ Quick Start**
+
+### **1\. Clone & Install**
+
+```bash
+git clone https://github.com/Hesham-Hamdan/Stunning-task.git
+cd Stunning-task
+npm install
+```
+
+### **2\. Configure Environment (Crucial)**
+
+This project uses the OpenAI SDK but is optimized for **Groq** (Llama 3\) to demonstrate high-speed "vibe coding" performance.
+
+Create a .env.local file in the root directory:
+
+```bash
+touch .env.local
+```
+
+Add the following configuration:
+
+High Speed (Recommended \- Groq):
+Get a free key at: [https://console.groq.com]
+OPENAI_API_KEY=gsk_your_groq_key_here
+OPENAI_BASE_URL= [https://api.groq.com/openai/v1]
+AI_MODEL=llama-3.3-70b-versatile
+
+### **3\. Run the App**
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000] in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## **🧠 Design Decisions**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### **Why Groq/Llama 3?**
 
-## Learn More
+For a "Vibe Coding" tool, latency is the friction point. I chose Groq because the inference is near-instant, maintaining the flow state for the user. Waiting 5+ seconds for a prompt refinement feels broken; Groq makes it feel real-time.
 
-To learn more about Next.js, take a look at the following resources:
+### **UX Choices**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Glassmorphism:** Chosen to match the modern, developer-centric aesthetic of AI tools.
+- **Mock Mode:** Implemented a robust fallback system so the UI never breaks, even without API credits.
+- **Server-Side Logic:** All AI calls are proxied through Next.js API routes (/api/refine) to protect API keys.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## **🔮 Future Improvements**
 
-## Deploy on Vercel
+With more time, I would add:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. **Streaming Text:** To further reduce perceived latency.
+2. **Auth Integration:** Saving refined prompts to a user's Stunning.so history (Supabase).
+3. **Direct "Build" Link:** Passing the refined prompt payload directly to the Stunning generation engine via URL parameters.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Built with ⚡ for Stunning.so
