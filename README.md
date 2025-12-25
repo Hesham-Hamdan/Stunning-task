@@ -37,11 +37,12 @@ touch .env.local
 
 Add the following configuration:
 
-High Speed (Recommended \- Groq):
+```bash
 Get a free key at: [https://console.groq.com]
 OPENAI_API_KEY=gsk_your_groq_key_here
 OPENAI_BASE_URL= [https://api.groq.com/openai/v1]
 AI_MODEL=llama-3.3-70b-versatile
+```
 
 ### **3\. Run the App**
 
